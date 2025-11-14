@@ -1,0 +1,25 @@
+{
+  "instructions": [
+    {
+      "action": "goto",
+      "url": "https://www.ycombinator.com/companies?isHiring=true&team_size=%5B%225%22%2C%2225%22%5D"
+    },
+    {
+      "action": "wait",
+      "duration": "10s"
+    },
+    {
+      "action": "scroll-to-end"
+    },
+    {
+      "action": "wait",
+      "duration": "5s"
+    },
+    {
+      "action": "scrape-company-urls"
+    },
+    {
+      "action": "scrape-company-details"
+    }
+  ]
+}
